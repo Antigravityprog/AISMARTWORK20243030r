@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Portfolio — Academic, Research &amp; Creative Archive (M1)</title>
+    <meta
+      name="description"
+      content="Personal academic and creative portfolio foundation showcasing research reports, data analysis projects, generated visual assets, motion graphics, and interactive ebooks."
+    />
+    <meta
+      name="keywords"
+      content="student portfolio, academic research, data analysis, motion graphics, interactive ebook, visual design"
+    />
+    <meta name="author" content="[Student Name Placeholder]" />
+    <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#070d19" media="(prefers-color-scheme: dark)" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Student Portfolio — Academic, Research & Creative Archive" />
+    <meta
+      property="og:description"
+      content="A curated academic and creative portfolio built to present research, data analysis, motion design, visual assets, and interactive ebooks."
+    />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="ko_KR" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Student Portfolio — Academic & Creative Archive" />
+    <meta
+      name="twitter:description"
+      content="Academic research, data analysis, motion studies, visual gallery, and interactive ebook archive."
+    />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      (function () {
+        try {
+          var savedTheme = localStorage.getItem('portfolio_theme');
+          var theme =
+            savedTheme === 'dark' || savedTheme === 'light'
+              ? savedTheme
+              : window.matchMedia('(prefers-color-scheme: dark)').matches
+                ? 'dark'
+                : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+          var savedLang = localStorage.getItem('portfolio_lang');
+          if (savedLang === 'ko' || savedLang === 'en') {
+            document.documentElement.setAttribute('lang', savedLang);
+          }
+        } catch (e) {
+          // Fallback safely if storage is unavailable
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
